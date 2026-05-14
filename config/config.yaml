@@ -1,0 +1,67 @@
+# Configuration file for Python UI & API Automation Framework
+
+# Jira Configuration
+jira:
+  base_url: "https://jira.example.com"
+  ui_url: "https://jira.example.com/browse"
+  api_token: "your_jira_api_token_here"
+  project_key: "SCRUM"
+
+# Figma Configuration
+figma:
+  base_url: "https://api.figma.com"
+  api_key: "your_figma_api_key_here"
+  file_key: "your_figma_file_key_here"
+
+# Planner Agent Configuration
+planner_agent:
+  base_url: "https://planner-agent.example.com"
+  ui_url: "https://planner-agent.example.com/dashboard"
+  max_scenarios: 15
+
+# Authoring Agent Configuration
+authoring_agent:
+  base_url: "https://authoring-agent.example.com"
+  ui_url: "https://authoring-agent.example.com/dashboard"
+
+# TestRail Configuration
+testrail:
+  base_url: "https://testrail.example.com"
+  ui_url: "https://testrail.example.com/index.php"
+  api_key: "your_testrail_api_key_here"
+  username: "your_testrail_username"
+  project_id: 5
+  suite_id: 9
+  section_id: 65
+
+# Requirements Agent Configuration
+requirements_agent:
+  base_url: "https://requirements-agent.example.com"
+  timeout: 30
+
+# Version Control Configuration
+version_control:
+  base_url: "https://version-control.example.com"
+  enable_tracking: true
+
+# WebDriver Configuration
+webdriver:
+  browser: "chrome"
+  headless: false
+  implicit_wait: 10
+  explicit_wait: 20
+  page_load_timeout: 30
+
+# Test Execution Configuration
+test_execution:
+  retry_count: 3
+  retry_delay: 2
+  screenshot_on_failure: true
+
+# Reporting Configuration
+reporting:
+  email_enabled: true
+  email_recipients:
+    - "qa-team@example.com"
+  smtp_server: "smtp.example.com"
+  smtp_port: 587
